@@ -1,0 +1,62 @@
+EIZM-001A | Touch Pro
+Rev. A01 - Engineering Preview
+
+Copyright (c) 2026 Omar Alchaar / EIZM LAB
+
+PROJECT MATERIAL LICENSE
+
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+SPDX-License-Identifier: CC-BY-NC-SA-4.0
+
+To the extent that the project owner holds the applicable rights,
+the original project materials made available under this notice
+are licensed under CC BY-NC-SA 4.0. These materials include the
+released schematic, PCB design and manufacturing data, and original
+project documentation and illustrations, unless otherwise indicated.
+
+Official license:
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Full legal text:
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en
+
+ATTRIBUTION AND REUSE
+
+The license permits copying, sharing and adapting the licensed
+materials for non-commercial purposes, subject to its conditions.
+
+Credit Omar Alchaar / EIZM LAB, identify the project and revision,
+provide the license link and indicate changes when applicable.
+When distributing adaptations, comply with the ShareAlike
+requirements of the official license.
+
+Suggested attribution:
+EIZM-001A | Touch Pro, Rev. A01, by Omar Alchaar / EIZM LAB,
+licensed under CC BY-NC-SA 4.0.
+
+Commercial permissions outside the license may be requested
+separately from the project owner.
+
+EXCLUDED MATERIAL AND OTHER RIGHTS
+
+The Eizm Teknoloji name and logo are excluded from this license.
+Third-party components, datasheets, graphics, libraries and other
+materials retain their applicable rights and license terms.
+
+This notice does not grant patent or trademark rights.
+The license applies to the rights covered by its own provisions.
+Rights to manufacture or sell hardware are not established solely
+by the availability of the design files.
+
+DEVELOPMENT STATUS
+
+Rev. A01 is an engineering preview intended for non-commercial
+evaluation. The design has not been physically validated and is
+not approved for manufacture, commercial deployment or industrial use.
+Review the accompanying documentation and known issues before use.
+
+The official CC BY-NC-SA 4.0 legal text governs the licensed
+materials, including its warranty and liability provisions.
+This project notice identifies the licensed materials and provides
+a plain-language overview; it does not amend the official license
+or restrict rights granted under it.
